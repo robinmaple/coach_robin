@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "player_id": "test001",
+  "age": 12,
+  "timestamp": "2026-02-11 00:26:17",
+  "processing_steps": {
+    "video_processing": {
+      "status": "completed",
+      "duration": 0.2679893970489502
+    },
+    "pose_extraction": {
+      "status": "completed",
+      "duration": 3.891144275665283
+    },
+    "kick_detection": {
+      "status": "completed",
+      "duration": 0.0017542839050292969
+    },
+    "motion_analysis": {
+      "status": "completed",
+      "duration": 0.0
+    },
+    "technical_scoring": {
+      "status": "completed",
+      "duration": 0.0019991397857666016
+    },
+    "feedback_generation": {
+      "status": "completed",
+      "duration": 0.0013523101806640625
+    },
+    "result_saving": {
+      "status": "completed",
+      "duration": 0.006284236907958984
+    }
+  },
+  "errors": [],
+  "video_info": {
+    "total_frames": 142,
+    "sampling_rate": 3,
+    "original_path": "data/raw_videos/sample_kick.mp4"
+  },
+  "pose_info": {
+    "total_frames_analyzed": 142,
+    "valid_pose_frames": 103,
+    "pose_quality_ratio": 0.7253521126760564,
+    "keypoints_available": true
+  },
+  "kick_info": {
+    "kick_frame": 52,
+    "is_valid_kick": true,
+    "peak_velocity": 0.3270065274581752,
+    "plant_foot_angle": 43.264408602802604,
+    "plant_foot_side": "LEFT",
+    "kicking_foot_side": "RIGHT"
+  },
+  "motion_phases": {
+    "preparation": {
+      "start_frame": 44,
+      "end_frame": 48,
+      "description": "Wind-up and plant foot placement",
+      "avg_plant_knee_angle": 168.71374654558613,
+      "valid_frames": 3,
+      "total_frames": 5
+    },
+    "execution": {
+      "start_frame": 49,
+      "end_frame": 53,
+      "description": "Kicking leg swing and ball impact",
+      "avg_plant_knee_angle": 42.53838287582206,
+      "valid_frames": 3,
+      "total_frames": 5
+    },
+    "follow_through": {
+      "start_frame": 54,
+      "end_frame": 57,
+      "description": "Post-impact motion and recovery"
+    }
+  },
+  "scoring_results": {
+    "overall_score": 33.8,
+    "component_scores": {
+      "plant_foot_angle": 10.0,
+      "plant_foot_stability": 79.1,
+      "knee_extension": 20.5,
+      "body_lean": 20.0,
+      "arm_coordination": 33.9,
+      "follow_through": 50.0
+    },
+    "technical_metrics": {
+      "plant_foot_angle": 43.264408602802604,
+      "plant_foot_stability": 79.0789205731889,
+      "knee_extension": 20.451192640889236,
+      "body_lean": 20.0,
+      "arm_coordination": 33.89143101678729,
+      "follow_through": 50.0
+    },
+    "weights_used": {
+      "plant_foot_angle": 0.25,
+      "plant_foot_stability": 0.2,
+      "knee_extension": 0.2,
+      "body_lean": 0.15,
+      "arm_coordination": 0.1,
+      "follow_through": 0.1
+    },
+    "age_adjustments": "U14",
+    "is_valid": true,
+    "score_explanation": "Basic technique - significant improvement needed in plant foot angle"
+  },
+  "feedback": {
+    "primary_focus": "Plant Foot Angle",
+    "suggestions": [
+      "Plant foot should be beside the ball, pointing forward",
+      "Lean forward 15-30\u00b0 for better balance and power",
+      "Extend your kicking leg fully at impact for more power"
+    ],
+    "strengths": [
+      "Plant Foot Stability: 79.1/100"
+    ],
+    "areas_for_improvement": [
+      "Plant Foot Angle: 10.0/100",
+      "Knee Extension: 20.5/100",
+      "Body Lean: 20.0/100",
+      "Arm Coordination: 33.9/100",
+      "Follow Through: 50.0/100"
+    ],
+    "performance_level": "basic",
+    "age_group": "U14",
+    "tone": "instructional",
+    "score": 33.8,
+    "primary_emoji": "\ud83d\udcaa",
+    "component_feedback": {},
+    "progress_note": "Great improvement! Up 20.0 points from last time!",
+    "encouragement": "Focus on basics. Break down each component and practice slowly."
+  },
+  "session_id": "20260211_002621",
+  "storage_path": "C:\\Robin\\coach_robin\\utils\\..\\data\\player_data\\test001.json",
+  "total_processing_time": 4.170523643493652,
+  "processing_efficiency": {
+    "frames_per_second": 34.04848219036745,
+    "real_time_factor": 0.8810965444000673
+  },
+  "score": 33.8,
+  "performance_summary": {
+    "total_time": 4.170523643493652,
+    "step_times": {
+      "video_processing": 0.2679893970489502,
+      "pose_extraction": 3.891144275665283,
+      "kick_detection": 0.0017542839050292969,
+      "motion_analysis": 0.0,
+      "technical_scoring": 0.0019991397857666016,
+      "feedback_generation": 0.0013523101806640625,
+      "result_saving": 0.006284236907958984
+    },
+    "pose_quality": 0.7253521126760564,
+    "kick_validity": true,
+    "score_reliability": "high"
+  },
+  "pipeline_processing_time": 4.187587738037109
+}
