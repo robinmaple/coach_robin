@@ -1,0 +1,40 @@
+{
+  "player_id": "test_player_001",
+  "sessions": [
+    {
+      "session_id": "20260210_174801",
+      "timestamp": "2026-02-10T17:48:01.944074",
+      "skill": "shooting",
+      "metric": "plant_foot_stability",
+      "score": 0,
+      "feedback": {
+        "score": 0,
+        "primary_focus": "Plant Foot Placement",
+        "suggestions": [
+          "Focus on plant foot placement",
+          "Film yourself and check if your foot is beside the ball"
+        ],
+        "progress": "First measurement - track your improvement over time!"
+      },
+      "technical_data": {
+        "kick_frame": 52,
+        "plant_distance_ratio": 4.710889067778412,
+        "optimal_ratio": 1.3,
+        "age_group": "u14",
+        "frames_analyzed": 142,
+        "valid_pose_frames": 103,
+        "keypoints_snapshot": {
+          "plant_ankle": [
+            0.08320244401693344,
+            0.44342583417892456
+          ],
+          "support_hip": [
+            -0.09638389199972153,
+            0.25261610746383667
+          ]
+        }
+      },
+      "video_path": "data/raw_videos/sample_kick.mp4"
+    }
+  ]
+}
